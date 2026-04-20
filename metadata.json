@@ -1,0 +1,6 @@
+{
+  "name": "Principio de Pascal",
+  "description": "Simulación interactiva que compara cómo la presión afecta a un gas (compresible) versus un líquido (incompresible), demostrando el principio de Pascal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
